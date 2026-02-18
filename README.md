@@ -1,7 +1,6 @@
 <h1 align="left">Hi, I’m Shraddha!</h1>
 
-<p>I’m currently working with <b>Kotlin</b>, <b>Python</b>, and delving into the <b>Open Source</b> world.<br>
-Learning, contributing, and connecting with the community.</p>
+<p>Building with the MERN stack. Into clean UI, scalable systems, and open source. </p>
 
 <p>Reach me at <b>shraddhaatiwarii@gmail.com</b> 📧</p>
 
